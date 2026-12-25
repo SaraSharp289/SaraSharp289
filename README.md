@@ -1,16 +1,13 @@
-## Hi there 👋
+# Yo, I'm SaraSharp289 🌿
 
-<!--
-**SaraSharp289/SaraSharp289** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open-source maintainer. Learning, building, repeating.
 
-Here are some ideas to get you started:
+Morning! Building with Python and TypeScript | Frontend engineer | R | history ✨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Curious about:** self-hosting and databases
+
+**Random fact:** My editor config is older than some of my repos.
+
+**Who am I:** Open-source maintainer · Bash.
+
+Thanks for stopping by!
